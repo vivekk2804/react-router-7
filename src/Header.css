@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: lightgrey;
+}
+
+.header ul {
+  display: flex;
+  list-style-type: none;
+  width: 450px;
+  justify-content: space-around;
+  margin: auto;
+}
+
+.header ul li {
+  padding: "10px";
+}
+
+.header .link h2 {
+  margin: 0;
+}
+
+.header .link {
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.collage .link {
+  text-decoration: none;
+  font-size: "20px";
+  margin: 10px;
+}
+
+/* .active {
+  font-weight: 900;
+  color: azure;
+}
+
+.custom-active:hover {
+  color: blue;
+} */
